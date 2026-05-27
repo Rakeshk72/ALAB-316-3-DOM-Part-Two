@@ -1,0 +1,100 @@
+/* Root Colors */
+
+:root {
+  --main-bg: #4a4e69;
+  --top-menu-bg: #22223b;
+  --sub-menu-bg: #9a8c98;
+}
+
+/* Reset */
+
+* {
+  box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+header {
+  height: 60px;
+  position: relative;
+}
+
+/* Navigation */
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+/* Menu Links */
+
+nav a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  padding: 20px;
+  cursor: pointer;
+}
+
+/* Top Menu */
+
+#top-menu {
+  height: 60px;
+  background-color: var(--top-menu-bg);
+  position: relative;
+  z-index: 20;
+}
+
+/* Sub Menu */
+
+#sub-menu {
+  height: 60px;
+  width: 100%;
+  background-color: var(--sub-menu-bg);
+  position: absolute;
+  top: 0;
+  z-index: 10;
+
+  transition: top 0.5s ease-out;
+}
+
+/* Hover Effect */
+
+#sub-menu a:hover {
+  background-color: var(--top-menu-bg);
+}
+
+/* Active Link */
+
+nav a.active {
+  background-color: var(--sub-menu-bg);
+  color: var(--main-bg);
+}
+
+/* Main Section */
+
+main {
+  min-height: calc(100vh - 60px);
+
+  background-color: var(--main-bg);
+
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Heading */
+
+h1 {
+  font-size: 48px;
+}
